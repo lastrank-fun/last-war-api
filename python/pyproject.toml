@@ -1,0 +1,21 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "lastwar-api"
+version = "0.1.0"
+description = "Unofficial Last War: Survival API client: players, alliances, servers, rankings (LastRank)"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.9"
+keywords = ["last war", "last war survival", "lastwar", "api", "alliance", "ranking", "lastrank"]
+classifiers = ["Programming Language :: Python :: 3", "License :: OSI Approved :: MIT License", "Topic :: Games/Entertainment"]
+
+[project.urls]
+Homepage = "https://lastrank.fun/last-war-api"
+Documentation = "https://lastrank.fun/api-docs"
+Source = "https://github.com/lastrank-fun/last-war-api"
+
+[tool.hatch.build.targets.wheel]
+packages = ["lastwar_api"]

@@ -1,0 +1,11 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
+  "name": "io.github.lastrank-fun/lastrank",
+  "title": "LastRank — Last War data",
+  "description": "Ask about Last War: Survival players, alliances, servers, migrations and Buster Killer (unofficial data, updated daily).",
+  "version": "1.0.0",
+  "websiteUrl": "https://lastrank.fun/mcp",
+  "remotes": [
+    { "type": "streamable-http", "url": "https://lastrank.fun/mcp" }
+  ]
+}

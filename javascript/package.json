@@ -1,0 +1,31 @@
+{
+  "name": "lastwar-api",
+  "version": "0.1.0",
+  "description": "Unofficial Last War: Survival API client: players, alliances, servers, rankings (LastRank)",
+  "type": "module",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "README.md"
+  ],
+  "keywords": [
+    "last war",
+    "last war survival",
+    "lastwar",
+    "api",
+    "alliance",
+    "ranking",
+    "lastrank"
+  ],
+  "homepage": "https://lastrank.fun/last-war-api",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lastrank-fun/last-war-api"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
